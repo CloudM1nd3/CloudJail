@@ -216,7 +216,7 @@ public enum Messages {
 
     public void send(CommandSender sender, String... replacements) {
         if (sender == null) return;
-        Component message = ColorService.processLegacy(get(replacements));
+        Component message = ColorService.process(get(replacements));
         if(message.equals(Component.empty())) return;
 
         sender.sendMessage(message);
@@ -226,7 +226,7 @@ public enum Messages {
         if (sender == null) return;
         List<String> listSection = getList(replacements);
         for (String s : listSection) {
-            sender.sendMessage(ColorService.processLegacy(s));
+            sender.sendMessage(ColorService.process(s));
         }
     }
 }

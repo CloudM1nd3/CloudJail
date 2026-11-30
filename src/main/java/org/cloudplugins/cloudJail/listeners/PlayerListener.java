@@ -59,7 +59,7 @@ public class PlayerListener implements Listener {
     }
 
     private void sendAB(Player player, Messages message) {
-        player.sendActionBar(ColorService.processLegacy(message.get()));
+        player.sendActionBar(ColorService.process(message.get()));
     }
 
     @EventHandler(ignoreCancelled = true)

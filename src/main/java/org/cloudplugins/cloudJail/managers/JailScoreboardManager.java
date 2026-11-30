@@ -144,7 +144,7 @@ public class JailScoreboardManager {
     }
 
     private Component renderTitle(Punishment punishment) {
-        return ColorService.processLegacy(apply(titleTemplate, punishment));
+        return ColorService.process(apply(titleTemplate, punishment));
     }
 
     private Component renderLine(String template, Punishment punishment) {
@@ -152,7 +152,7 @@ public class JailScoreboardManager {
         if (text.isEmpty()) {
             return Component.text(" ");
         }
-        return ColorService.processLegacy(text);
+        return ColorService.process(text);
     }
 
     private String apply(String template, Punishment punishment) {
